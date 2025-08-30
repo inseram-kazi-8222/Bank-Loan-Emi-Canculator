@@ -1,0 +1,24 @@
+#include <stdio.h>
+
+int main() {
+    float PA, ROI, tenureYears, tenureMonths, EMI;
+
+    printf("Enter Principal Amount (PA): ");
+    scanf("%f", &PA);   // Input
+
+    printf("Enter Tenure (in Years): ");
+    scanf("%f", &tenureYears);
+
+    printf("Enter Rate of Interest (ROI %%): ");
+    scanf("%f", &ROI);
+
+   
+    tenureMonths = tenureYears * 12;   // Convert years into months
+
+    
+    EMI = ((PA / tenureMonths) + (PA * ROI / 100)) / 12; // Direct EMI calculation
+
+    printf("\nYour Monthly EMI = %.2f\n", EMI); // Output
+
+    return 0;
+}
